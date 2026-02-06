@@ -1,0 +1,4 @@
+Fichier: error-test.js
+Erreur: Line 5: Unexpected token }
+
+Note: OPENAI_API_KEY non configurée
